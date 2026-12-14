@@ -2,7 +2,7 @@
 
 Researcher in **virtual reality, virtual humans and human–computer interaction**. I study how the motion and behaviour of virtual humans shape human perception, interaction and stress in VR, and I build the systems that test it: from motion capture and Unreal Engine scenes to data analysis.
 
-🌐 **[yuliyapatotskaya.github.io](https://yuliyapatotskaya.github.io)** · [ORCID](https://orcid.org/0009-0008-0949-7056) · [LinkedIn](https://fr.linkedin.com/in/yuliya-patotskaya) · [VR research videos](https://www.youtube.com/@selenaVRScenes/videos)
+🌐 **[yuliyapatotskaya.github.io](https://yuliyapatotskaya.github.io)** · [Google Scholar](https://scholar.google.com/citations?user=JMJIp9UAAAAJ&hl=en) · [ORCID](https://orcid.org/0009-0008-0949-7056) · [LinkedIn](https://fr.linkedin.com/in/yuliya-patotskaya) · [VR research videos](https://www.youtube.com/@selenaVRScenes/videos)
 
 ### Research code and data
 
